@@ -1,0 +1,12 @@
+{
+  "name": "nectar-egypt-functions",
+  "description": "Firebase Cloud Functions for Nectar Egypt E-Commerce (Paymob Egypt & COD)",
+  "engines": {
+    "node": "20"
+  },
+  "main": "index.js",
+  "dependencies": {
+    "firebase-admin": "^12.7.0",
+    "firebase-functions": "^6.1.0"
+  }
+}

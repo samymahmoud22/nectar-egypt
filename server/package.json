@@ -1,0 +1,20 @@
+{
+  "name": "nectar-egypt-server",
+  "version": "1.0.0",
+  "description": "Free Blaze-less Express API for Nectar Egypt (Paymob Egypt, COD, Orders, Admin)",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "test": "node --test order_logic.test.js api.test.js",
+    "admin": "node scripts/set-admin.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.21.1",
+    "firebase-admin": "^12.7.0"
+  }
+}
